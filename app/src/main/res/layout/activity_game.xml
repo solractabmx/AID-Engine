@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hu.aidgames.aidengine.testbed.HudOverlayView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/game_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:clickable="true"
+    android:focusable="true">
+
+    <hu.aidgames.aidengine.testbed.NativeGameView
+        android:id="@+id/game_surface"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- XML-owned crosshair. The native renderer no longer draws this element. -->
+    <ImageView
+        android:id="@+id/crosshair_control"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_gravity="center"
+        android:src="@drawable/mc_crosshair"
+        android:contentDescription="Célkereszt"
+        android:importantForAccessibility="no"
+        android:clickable="false" />
+
+    <!-- XML-owned joystick base and movable knob. -->
+    <FrameLayout
+        android:id="@+id/move_zone"
+        android:layout_width="190dp"
+        android:layout_height="190dp"
+        android:layout_gravity="start|bottom"
+        android:layout_marginStart="15dp"
+        android:layout_marginBottom="15dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:tag="joystick-zone"
+        android:clickable="false"
+        android:importantForAccessibility="no">
+
+        <View
+            android:id="@+id/joystick_base"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:background="@drawable/mc_joystick_base"
+            android:clickable="false" />
+
+        <View
+            android:id="@+id/joystick_knob"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:layout_gravity="center"
+            android:background="@drawable/mc_joystick_knob"
+            android:clickable="false" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/sprint_control"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_gravity="end|bottom"
+        android:layout_marginEnd="125dp"
+        android:layout_marginBottom="26dp"
+        android:background="@drawable/mc_sprint"
+        android:gravity="center"
+        android:text=""
+        android:textColor="#E6D6A5"
+        android:textSize="30sp"
+        android:alpha="0.72"
+        android:clickable="false"
+        android:contentDescription="Sprint"
+        android:importantForAccessibility="no" />
+
+    <TextView
+        android:id="@+id/attack_control"
+        android:layout_width="88dp"
+        android:layout_height="88dp"
+        android:layout_gravity="end|bottom"
+        android:layout_marginEnd="28dp"
+        android:layout_marginBottom="22dp"
+        android:background="@drawable/mc_attack"
+        android:gravity="center"
+        android:text=""
+        android:textColor="#F0D8A5"
+        android:textSize="30sp"
+        android:alpha="0.92"
+        android:clickable="false"
+        android:contentDescription="Attack"
+        android:importantForAccessibility="no" />
+
+    <TextView
+        android:id="@+id/reload_control"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_gravity="end|bottom"
+        android:layout_marginEnd="190dp"
+        android:layout_marginBottom="100dp"
+        android:background="@drawable/mc_reload"
+        android:gravity="center"
+        android:text=""
+        android:textColor="#F5E5B5"
+        android:textSize="28sp"
+        android:alpha="0.82"
+        android:clickable="false"
+        android:contentDescription="Reload"
+        android:importantForAccessibility="no" />
+
+
+    <TextView
+        android:id="@+id/weapon_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|bottom"
+        android:layout_marginBottom="58dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp"
+        android:background="#A51D241F"
+        android:text="SERVICE PISTOL"
+        android:textColor="#E5D8B5"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:clickable="false" />
+
+    <LinearLayout
+        android:id="@+id/pixel_hotbar"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_gravity="center_horizontal|bottom"
+        android:layout_marginBottom="8dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@drawable/mc_hud_panel"
+        android:paddingStart="5dp"
+        android:paddingEnd="5dp"
+        android:clickable="false"
+        android:importantForAccessibility="no">
+
+        <ImageView
+            android:id="@+id/weapon_slot_0"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:src="@drawable/mc_hotbar_selected"
+            android:contentDescription="Service pistol"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <ImageView
+            android:id="@+id/weapon_slot_1"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:src="@drawable/mc_hotbar_slot"
+            android:contentDescription="Rifle"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <ImageView
+            android:id="@+id/weapon_slot_2"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:src="@drawable/mc_hotbar_slot"
+            android:contentDescription="Submachine gun"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <ImageView
+            android:id="@+id/weapon_slot_3"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:src="@drawable/mc_hotbar_slot"
+            android:contentDescription="Shotgun"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <ImageView
+            android:id="@+id/weapon_slot_4"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:src="@drawable/mc_hotbar_slot"
+            android:contentDescription="Combat knife"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/mission_banner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="12dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:background="#B51D241F"
+        android:text="BUNKER ASSAULT  |  CLEAR THE BUNKER, REACH THE EXIT"
+        android:textColor="#E5D8B5"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:clickable="false" />
+
+    <Button
+        android:id="@+id/pause_game"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="top|center"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="40dp"
+        android:text="I I"
+        android:textSize="11sp"
+        android:backgroundTint="#4E5545"
+        android:textColor="#F0E7CD" />
+
+</hu.aidgames.aidengine.testbed.HudOverlayView>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:fitsSystemWindows="true" android:background="#FF191C22">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="2dp" android:gravity="center_vertical">
+        <Button style="@style/EdBtn" android:id="@+id/editor_back" android:text="‹" />
+        <TextView android:id="@+id/editor_title" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:paddingLeft="6dp" android:singleLine="true" android:textColor="#FFFFFFFF" android:textStyle="bold" android:textSize="13sp" />
+        <Button style="@style/EdBtn" android:id="@+id/editor_undo" android:text="↶" />
+        <Button style="@style/EdBtn" android:id="@+id/editor_redo" android:text="↷" />
+        <Button style="@style/EdBtn" android:id="@+id/editor_save" android:text="💾" />
+        <Button style="@style/EdBtn" android:id="@+id/editor_playtest" android:text="▶" />
+        <Button style="@style/EdBtn" android:id="@+id/editor_menu" android:text="⋮" />
+    </LinearLayout>
+
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FF21252D" android:scrollbars="none">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <Button style="@style/EdBtn" android:id="@+id/tool_select" android:text="✋ Select" />
+            <Button style="@style/EdBtn" android:id="@+id/tool_move" android:text="✥ Move" />
+            <Button style="@style/EdBtn" android:id="@+id/tool_rotate" android:text="⟳ Rotate" />
+            <Button style="@style/EdBtn" android:id="@+id/tool_scale" android:text="⤢ Scale" />
+            <Button style="@style/EdBtn" android:id="@+id/tool_area" android:text="▭ Box" />
+            <Button style="@style/EdBtn" android:id="@+id/tool_paint" android:text="🖌 Paint" />
+            <Button style="@style/EdBtn" android:id="@+id/tool_erase" android:text="⌫ Erase" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <LinearLayout android:id="@+id/editor_viewport_stack" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical">
+      <FrameLayout android:id="@+id/editor_top_viewport" android:layout_width="match_parent" android:layout_height="match_parent">
+        <hu.aidgames.aidengine.testbed.LevelEditorView android:id="@+id/level_editor_canvas" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:id="@+id/editor_coordinates" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="6dp" android:textColor="#FF8FB9D8" android:textSize="11sp" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end|top" android:orientation="vertical">
+            <Button style="@style/EdBtn" android:id="@+id/editor_zoom_in" android:text="+" />
+            <Button style="@style/EdBtn" android:id="@+id/editor_zoom_out" android:text="−" />
+            <Button style="@style/EdBtn" android:id="@+id/editor_fit" android:text="⛶" />
+        </LinearLayout>
+      </FrameLayout>
+      <hu.aidgames.aidengine.testbed.LevelEditorView android:id="@+id/level_editor_side_canvas" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/editor_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingLeft="8dp" android:singleLine="true" android:textColor="#FF9AA4B2" android:textSize="11sp" android:background="#FF21252D" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button style="@style/EdTab" android:id="@+id/sheet_layers" android:text="Hierarchy" />
+        <Button style="@style/EdTab" android:id="@+id/sheet_inspector" android:text="Inspector" />
+        <Button style="@style/EdTab" android:id="@+id/tool_object" android:text="+ Create" />
+        <Button style="@style/EdTab" android:id="@+id/sheet_assets" android:text="Assets" />
+        <Button style="@style/EdTab" android:id="@+id/sheet_tiles" android:text="Tiles" />
+        <Button style="@style/EdTab" android:id="@+id/tool_tile" android:text="Tilemap" />
+        <Button style="@style/EdTab" android:id="@+id/tool_more" android:text="⚙" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/editor_bottom_sheet" android:layout_width="match_parent" android:layout_height="260dp" android:orientation="vertical" android:background="#FF21252D">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <TextView android:id="@+id/editor_sheet_title" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:paddingLeft="8dp" android:text="HIERARCHY" android:textColor="#FF7FB0FF" android:textStyle="bold" android:textSize="12sp" />
+            <Button style="@style/EdBtn" android:id="@+id/editor_sheet_close" android:text="▾" />
+        </LinearLayout>
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:id="@+id/editor_sheet_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="4dp">
+                <LinearLayout android:id="@+id/editor_hierarchy_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                <TextView android:id="@+id/inspector_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFE6EAF0" android:padding="8dp" android:visibility="gone" />
+                <Button style="@style/EdWide" android:id="@+id/inspector_edit" android:text="Edit properties" android:visibility="gone" />
+                <LinearLayout android:id="@+id/editor_create_tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                    <Button style="@style/EdWide" android:id="@+id/add_room" android:text="Room" />
+                    <Button style="@style/EdWide" android:id="@+id/add_corridor" android:text="Corridor" />
+                    <Button style="@style/EdWide" android:id="@+id/add_wall" android:text="Wall" />
+                    <Button style="@style/EdWide" android:id="@+id/add_floor" android:text="Floor" />
+                    <Button style="@style/EdWide" android:id="@+id/add_ceiling" android:text="Ceiling" />
+                    <Button style="@style/EdWide" android:id="@+id/add_pillar" android:text="Pillar" />
+                    <Button style="@style/EdWide" android:id="@+id/add_door" android:text="Door" />
+                    <Button style="@style/EdWide" android:id="@+id/add_player" android:text="Player spawn" />
+                    <Button style="@style/EdWide" android:id="@+id/add_enemy" android:text="Enemy" />
+                    <Button style="@style/EdWide" android:id="@+id/add_ammo" android:text="Ammo" />
+                    <Button style="@style/EdWide" android:id="@+id/add_medkit" android:text="Medkit" />
+                    <Button style="@style/EdWide" android:id="@+id/add_light" android:text="Light" />
+                    <Button style="@style/EdWide" android:id="@+id/add_trigger" android:text="Trigger" />
+                    <Button style="@style/EdWide" android:id="@+id/add_model" android:text="Model" />
+                    <Button style="@style/EdWide" android:id="@+id/add_texture" android:text="Import texture" />
+                </LinearLayout>
+                <Button style="@style/EdWide" android:id="@+id/layer_selector" android:text="Layer: WALL ▾" android:visibility="gone" />
+                <Button style="@style/EdWide" android:id="@+id/layer_visibility" android:text="Layer visibility / lock" android:visibility="gone" />
+                <Button style="@style/EdWide" android:id="@+id/view_selector" android:text="View: 2D top-down" android:visibility="gone" />
+                <Button style="@style/EdWide" android:id="@+id/editor_grid" android:text="GRID: ON" android:visibility="gone" />
+                <Button style="@style/EdWide" android:id="@+id/editor_snap" android:text="SNAP: ON" android:visibility="gone" />
+                <Button style="@style/EdWide" android:id="@+id/editor_grid_size" android:text="GRID: 0.5" android:visibility="gone" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

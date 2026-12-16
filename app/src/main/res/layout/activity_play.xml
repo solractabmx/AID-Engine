@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#10151B" android:padding="14dp">
+ <TextView android:layout_width="match_parent" android:layout_height="52dp" android:gravity="center_vertical" android:text="SELECT GAME" android:textColor="#F0D18A" android:textSize="22sp" android:textStyle="bold" />
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Select a demo or one of your imported and editor-created projects." android:textColor="#AEB8C2" android:textSize="12sp" android:paddingBottom="10dp" />
+ <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+  <GridLayout android:id="@+id/game_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="2" android:alignmentMode="alignMargins" android:useDefaultMargins="true" />
+ </ScrollView>
+ <Button android:id="@+id/play_back" android:layout_width="match_parent" android:layout_height="46dp" android:text="BACK" android:backgroundTint="#4E5949" android:textColor="#FFF1C7" />
+</LinearLayout>

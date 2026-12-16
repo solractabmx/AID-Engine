@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center"
+    android:padding="28dp" android:background="#10151B">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="AID ENGINE TESTBED" android:textColor="#F0D18A" android:textStyle="bold"
+        android:textSize="34sp" android:letterSpacing="0.08" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:layout_marginBottom="34dp"
+        android:text="BUNKER ASSAULT · WWII" android:textColor="#AEB8C2" android:textSize="13sp" />
+    <Button android:id="@+id/menu_play" android:layout_width="260dp" android:layout_height="58dp"
+        android:text="PLAY" android:textStyle="bold" android:textSize="18sp"
+        android:backgroundTint="#76572F" android:textColor="#FFF1C7" />
+    <Button android:id="@+id/menu_new_game" android:layout_width="260dp" android:layout_height="58dp"
+        android:layout_marginTop="14dp" android:text="CREATE NEW GAME"
+        android:textStyle="bold" android:textSize="16sp" android:backgroundTint="#4E5949"
+        android:textColor="#FFF1C7" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="30dp" android:text="AID Engine · Android Edition"
+        android:textColor="#65717C" android:textSize="10sp" />
+</LinearLayout>

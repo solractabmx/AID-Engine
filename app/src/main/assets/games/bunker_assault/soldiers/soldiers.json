@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "soldiers": [
+    {"id":"infantry","name":"Infantryman","health":100,"moveSpeed":1.65,"detectionRange":13,"attackRange":10,"attackDamage":8,"attackInterval":1.25},
+    {"id":"guard","name":"Bunker Guard","health":125,"moveSpeed":1.35,"detectionRange":16,"attackRange":12,"attackDamage":10,"attackInterval":1.35},
+    {"id":"heavy","name":"Heavy Gunner","health":210,"moveSpeed":0.92,"detectionRange":18,"attackRange":16,"attackDamage":7,"attackInterval":0.42},
+    {"id":"officer","name":"Field Officer","health":150,"moveSpeed":1.80,"detectionRange":20,"attackRange":14,"attackDamage":13,"attackInterval":1.10}
+  ]
+}

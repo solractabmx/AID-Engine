@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "weapons": [
+    {
+      "id": "pistol",
+      "name": "Service Pistol",
+      "magazine": 12,
+      "reserve": 48,
+      "damage": 24,
+      "fireInterval": 0.28,
+      "reloadSeconds": 1.35,
+      "range": 35,
+      "automatic": false,
+      "unlockMission": "bunker_001"
+    },
+    {
+      "id": "rifle",
+      "name": "Bolt-action Rifle",
+      "magazine": 5,
+      "reserve": 30,
+      "damage": 78,
+      "fireInterval": 0.82,
+      "reloadSeconds": 2.1,
+      "range": 35,
+      "automatic": false,
+      "unlockMission": "bunker_001"
+    },
+    {
+      "id": "smg",
+      "name": "Submachine Gun",
+      "magazine": 30,
+      "reserve": 120,
+      "damage": 19,
+      "fireInterval": 0.095,
+      "reloadSeconds": 1.85,
+      "range": 26,
+      "automatic": true,
+      "unlockMission": "bunker_001"
+    },
+    {
+      "id": "shotgun",
+      "name": "Combat Shotgun",
+      "magazine": 6,
+      "reserve": 36,
+      "damage": 48,
+      "fireInterval": 0.72,
+      "reloadSeconds": 2.3,
+      "range": 22,
+      "automatic": false,
+      "unlockMission": "bunker_001"
+    },
+    {
+      "id": "knife",
+      "name": "Combat Knife",
+      "magazine": 0,
+      "reserve": 0,
+      "damage": 45,
+      "fireInterval": 0.55,
+      "reloadSeconds": 0,
+      "range": 2.2,
+      "automatic": false,
+      "unlockMission": "bunker_001"
+    }
+  ]
+}

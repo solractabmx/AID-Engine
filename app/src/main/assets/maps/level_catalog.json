@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "levels": [
+    {
+      "id": "level_001",
+      "file": "maps/levels/level_001.json",
+      "name": "Stonegate Keep",
+      "order": 1
+    },
+    {
+      "id": "level_002",
+      "file": "maps/levels/level_002.json",
+      "name": "Mossy Catacombs",
+      "order": 2
+    },
+    {
+      "id": "level_003",
+      "file": "maps/levels/level_003.json",
+      "name": "Forgotten Mines",
+      "order": 3
+    },
+    {
+      "id": "level_004",
+      "file": "maps/levels/level_004.json",
+      "name": "Nether Watch",
+      "order": 4
+    },
+    {
+      "id": "level_005",
+      "file": "maps/levels/level_005.json",
+      "name": "Deep Fortress",
+      "order": 5
+    },
+    {
+      "id": "level_006",
+      "file": "maps/levels/level_006.json",
+      "name": "Creeper Foundry",
+      "order": 6
+    },
+    {
+      "id": "level_007",
+      "file": "maps/levels/level_007.json",
+      "name": "Obsidian Halls",
+      "order": 7
+    },
+    {
+      "id": "level_008",
+      "file": "maps/levels/level_008.json",
+      "name": "Ancient Vault",
+      "order": 8
+    },
+    {
+      "id": "level_009",
+      "file": "maps/levels/level_009.json",
+      "name": "Basalt Passage",
+      "order": 9
+    },
+    {
+      "id": "level_010",
+      "file": "maps/levels/level_010.json",
+      "name": "The Final Stronghold",
+      "order": 10
+    }
+  ]
+}

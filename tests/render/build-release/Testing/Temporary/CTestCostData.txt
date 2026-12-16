@@ -1,0 +1,3 @@
+render_core_smoke 1 0.00363163
+render_level_integration 1 0.00494295
+---

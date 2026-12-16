@@ -1,0 +1,76 @@
+{
+  "campaignId": "bunker_assault_wwii",
+  "title": "Bunker Assault: WWII",
+  "missions": [
+    {
+      "id": "bunker_001",
+      "title": "Operation Iron Passage",
+      "levelAsset": "maps/levels/level_001.json",
+      "objective": "eliminate_hostiles_and_reach_exit",
+      "requiredKills": 3
+    },
+    {
+      "id": "bunker_002",
+      "title": "The Armory Breach",
+      "levelAsset": "maps/levels/level_002.json",
+      "objective": "eliminate_hostiles_and_reach_exit",
+      "requiredKills": 3
+    },
+    {
+      "id": "bunker_003",
+      "title": "Silent Communications",
+      "levelAsset": "maps/levels/level_003.json",
+      "objective": "eliminate_hostiles_and_reach_exit",
+      "requiredKills": 3
+    },
+    {
+      "id": "bunker_004",
+      "title": "Generator Blackout",
+      "levelAsset": "maps/levels/level_004.json",
+      "objective": "eliminate_hostiles_and_reach_exit",
+      "requiredKills": 3
+    },
+    {
+      "id": "bunker_005",
+      "title": "The Medical Wing",
+      "levelAsset": "maps/levels/level_005.json",
+      "objective": "eliminate_hostiles_and_reach_exit",
+      "requiredKills": 3
+    },
+    {
+      "id": "bunker_006",
+      "title": "Command Bunker",
+      "levelAsset": "maps/levels/level_006.json",
+      "objective": "eliminate_hostiles_and_reach_exit",
+      "requiredKills": 3
+    },
+    {
+      "id": "bunker_007",
+      "title": "Steel Corridor",
+      "levelAsset": "maps/levels/level_007.json",
+      "objective": "eliminate_hostiles_and_reach_exit",
+      "requiredKills": 3
+    },
+    {
+      "id": "bunker_008",
+      "title": "The Underground Depot",
+      "levelAsset": "maps/levels/level_008.json",
+      "objective": "eliminate_hostiles_and_reach_exit",
+      "requiredKills": 3
+    },
+    {
+      "id": "bunker_009",
+      "title": "Fortress Perimeter",
+      "levelAsset": "maps/levels/level_009.json",
+      "objective": "eliminate_hostiles_and_reach_exit",
+      "requiredKills": 3
+    },
+    {
+      "id": "bunker_010",
+      "title": "Last Stand at Dawn",
+      "levelAsset": "maps/levels/level_010.json",
+      "objective": "eliminate_hostiles_and_reach_exit",
+      "requiredKills": 3
+    }
+  ]
+}

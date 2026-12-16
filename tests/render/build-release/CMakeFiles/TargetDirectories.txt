@@ -1,0 +1,5 @@
+/mnt/data/doom_render_audit/tests/render/build-release/CMakeFiles/render_core_smoke.dir
+/mnt/data/doom_render_audit/tests/render/build-release/CMakeFiles/render_level_integration.dir
+/mnt/data/doom_render_audit/tests/render/build-release/CMakeFiles/test.dir
+/mnt/data/doom_render_audit/tests/render/build-release/CMakeFiles/edit_cache.dir
+/mnt/data/doom_render_audit/tests/render/build-release/CMakeFiles/rebuild_cache.dir

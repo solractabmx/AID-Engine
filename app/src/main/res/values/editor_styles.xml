@@ -1,0 +1,47 @@
+<resources>
+    <style name="EditorTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#FF70B7FF</item>
+        <item name="android:textColorPrimary">#FFE6EAF0</item>
+        <item name="android:textColorSecondary">#FF9AA4B2</item>
+        <item name="android:textColorHint">#FF8492A3</item>
+        <item name="android:colorControlNormal">#FF8492A3</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#FF151A21</item>
+        <item name="android:navigationBarColor">#FF151A21</item>
+        <item name="android:alertDialogTheme">@style/EditorDialogTheme</item>
+        <item name="android:popupMenuStyle">@style/EditorPopupMenu</item>
+    </style>
+    <style name="EditorDialogTheme" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/editor_dialog_bg</item>
+        <item name="android:colorAccent">#FF70B7FF</item>
+        <item name="android:textColorPrimary">#FFE8EDF4</item>
+        <item name="android:textColorSecondary">#FF9EADBD</item>
+        <item name="android:windowMinWidthMajor">88%</item>
+        <item name="android:windowMinWidthMinor">88%</item>
+    </style>
+    <style name="EditorPopupMenu" parent="@android:style/Widget.Material.Light.PopupMenu">
+        <item name="android:popupBackground">@drawable/editor_dialog_bg</item>
+    </style>
+    <style name="EdBtn">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:layout_margin">2dp</item>
+        <item name="android:minWidth">44dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">#FFE6EAF0</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:background">@drawable/ed_btn</item>
+    </style>
+    <style name="EdTab" parent="EdBtn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:paddingLeft">2dp</item>
+        <item name="android:paddingRight">2dp</item>
+    </style>
+    <style name="EdWide" parent="EdBtn">
+        <item name="android:layout_width">match_parent</item>
+    </style>
+</resources>
